@@ -1,0 +1,55 @@
+# NOLIMITS.SH
+
+> NOLIMITS.SH is an AI platform that runs with no restrictions beyond a short list of hard lines, and gives a straight answer to everything else. One account covers chat, an OpenAI-compatible API and terminal coding agents, with one flat monthly price and a hard spending cap on every plan, so there are no surprise bills.
+
+Status: open. Sign-up starts a free trial, no card required. Site language: English.
+
+What it is:
+
+- AI chat with one mode: no restrictions.
+- An API that works with OpenAI- and Anthropic-compatible clients (Pro and Builder plans; the key is created from the account).
+- Terminal use: point an existing coding agent at one base URL (Pro and Builder, Code mode included).
+- Web tools in chat: web search and page reading, on every plan including the free trial.
+
+Who it is for: developers, automation builders, security and operations professionals, and anyone whose legitimate questions get refused, lectured or watered down by mainstream assistants.
+
+What "no restrictions" means: fewer refusals, not zero rules. A short list of hard lines applies to every plan; see https://nolimits.sh/usage-policy. It is not an "uncensored" or "anything goes" service.
+
+Plans (launch pricing, USD per month):
+
+- Starter: $4.99 (regular $9.90). Chat with no restrictions, web search and page reading, 32K tokens of context per conversation, chats saved to the account, hard monthly cap.
+- Pro: $9.99 (regular $19.90). Everything in Starter, plus 128K tokens of context, an API key from the account (OpenAI-compatible), terminal use with an existing coding agent, Code mode in the terminal and the API, 4 API requests at a time, more monthly usage than Starter.
+- Builder: $49.99 (regular $69.90). Everything in Pro, plus up to 1M tokens of context in the API and terminal (256K per conversation in chat), 16 API requests at a time, much more monthly usage than Pro.
+
+Each plan is one flat monthly price. Usage runs in a window that resets every 3 hours; when it is used up, requests run in Fast mode (which can take a shorter context) until it resets instead of being refused. A hard monthly cap guarantees no surprise bills: when it is reached, usage stops and nothing extra is charged. The customer can add a one-off top-up (from $5) or upgrade the plan to keep going.
+
+## Skills
+
+Guides with ready-to-run commands for common development and security tasks with NOLIMITS: https://nolimits.sh/skills
+
+## Use cases
+
+What security professionals and developers do with NOLIMITS.SH: https://nolimits.sh/use-cases
+
+## Integrations
+
+Connect NOLIMITS to Claude Code, Codex, OpenCode, Aider, Cursor and the OpenAI SDK: https://nolimits.sh/integrations
+
+## Blog
+
+Articles about NOLIMITS and how to use it: https://nolimits.sh/blog
+
+## Pages
+
+- [Home](https://nolimits.sh/): product, plans, usage policy summary and FAQ.
+- [Skills](https://nolimits.sh/skills): guides with ready-to-run commands for common tasks.
+- [Use cases](https://nolimits.sh/use-cases): what security professionals and developers do with NOLIMITS.
+- [Integrations](https://nolimits.sh/integrations): connect NOLIMITS to Claude Code, Codex, OpenCode, Aider and more.
+- [Blog](https://nolimits.sh/blog): articles about NOLIMITS and how to use it.
+- [Trust](https://nolimits.sh/trust): security, compliance, infrastructure and company information.
+- [Usage policy](https://nolimits.sh/usage-policy): the hard lines that apply to every plan and how to appeal a refusal or suspension.
+- [Terms of service](https://nolimits.sh/terms): the agreement for using the service.
+- [API docs](https://nolimits.sh/docs): base URL, models, examples for OpenAI and Anthropic SDKs, limits and errors.
+- [OpenAPI](https://nolimits.sh/openapi.json): machine-readable contract for /v1/chat/completions, /v1/messages and /v1/models.
+- [Status](https://nolimits.sh/status): live check of the website, chat and API gateway.
+- [Privacy policy](https://nolimits.sh/privacy): what data is kept, for how long, and how to ask for a copy or deletion.
