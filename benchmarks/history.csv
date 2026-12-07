@@ -1,0 +1,5 @@
+week,model,seconds,output_tokens,tokens_per_second
+week-2026-50,nolimits-fast,2.6,405,153.3
+week-2026-50,nolimits-unrestricted,6.1,528,87.1
+week-2026-50,nolimits-code,3.2,146,45.9
+week-2026-50,nolimits-ultra,5.4,600,111.7
