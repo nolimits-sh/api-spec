@@ -5,9 +5,11 @@ Numbers vary with load and network; treat them as a weekly snapshot, not a guara
 
 | Model | Total time (s) | Output tokens | Tokens per second |
 |---|---|---|---|
-| `nolimits-fast` | 2.6 | 405 | 153.3 |
-| `nolimits-unrestricted` | 6.1 | 528 | 87.1 |
-| `nolimits-code` | 3.2 | 146 | 45.9 |
-| `nolimits-ultra` | 5.4 | 600 | 111.7 |
+| `nolimits-fast` | 15.6 | 398 | 25.5 |
+| `nolimits-unrestricted` | 8.2 | 491 | 59.8 |
+| `nolimits-code` | 4.9 | 116 | 23.6 |
+| `nolimits-ultra` | 5.6 | 600 | 107.5 |
 
 Prompt: "Write a Python function that checks whether a string is a valid IPv4 address, with three test cases."
+
+Run the same models with your own key: [nolimits.sh](https://nolimits.sh/?utm_source=github&utm_medium=benchmark&utm_campaign=weekly)
